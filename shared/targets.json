@@ -1,0 +1,884 @@
+{
+ "source": "Entity keys verified against https://eyes.nasa.gov/apps/solar-system/app.js on 2026-12-12; every path checked live in the app (c_2020_f3 removed: route rejected)",
+ "targets": [
+  {
+   "id": "home",
+   "display_name": "Solar System overview",
+   "type": "view",
+   "aliases": [
+    "home",
+    "overview",
+    "whole solar system"
+   ],
+   "path": "home"
+  },
+  {
+   "id": "sun",
+   "display_name": "Sun",
+   "type": "star",
+   "aliases": [
+    "the sun",
+    "sol"
+   ],
+   "path": "sun"
+  },
+  {
+   "id": "mercury",
+   "display_name": "Mercury",
+   "type": "planet",
+   "aliases": [],
+   "path": "mercury"
+  },
+  {
+   "id": "venus",
+   "display_name": "Venus",
+   "type": "planet",
+   "aliases": [],
+   "path": "venus"
+  },
+  {
+   "id": "earth",
+   "display_name": "Earth",
+   "type": "planet",
+   "aliases": [
+    "home planet",
+    "our planet"
+   ],
+   "path": "earth"
+  },
+  {
+   "id": "mars",
+   "display_name": "Mars",
+   "type": "planet",
+   "aliases": [
+    "red planet"
+   ],
+   "path": "mars"
+  },
+  {
+   "id": "jupiter",
+   "display_name": "Jupiter",
+   "type": "planet",
+   "aliases": [],
+   "path": "jupiter"
+  },
+  {
+   "id": "saturn",
+   "display_name": "Saturn",
+   "type": "planet",
+   "aliases": [
+    "ringed planet"
+   ],
+   "path": "saturn"
+  },
+  {
+   "id": "uranus",
+   "display_name": "Uranus",
+   "type": "planet",
+   "aliases": [],
+   "path": "uranus"
+  },
+  {
+   "id": "neptune",
+   "display_name": "Neptune",
+   "type": "planet",
+   "aliases": [],
+   "path": "neptune"
+  },
+  {
+   "id": "134340_pluto",
+   "display_name": "Pluto",
+   "type": "dwarf_planet",
+   "aliases": [
+    "pluto"
+   ],
+   "path": "134340_pluto"
+  },
+  {
+   "id": "1_ceres",
+   "display_name": "Ceres",
+   "type": "dwarf_planet",
+   "aliases": [],
+   "path": "1_ceres"
+  },
+  {
+   "id": "136199_eris",
+   "display_name": "Eris",
+   "type": "dwarf_planet",
+   "aliases": [],
+   "path": "136199_eris"
+  },
+  {
+   "id": "136108_haumea",
+   "display_name": "Haumea",
+   "type": "dwarf_planet",
+   "aliases": [],
+   "path": "136108_haumea"
+  },
+  {
+   "id": "136472_makemake",
+   "display_name": "Makemake",
+   "type": "dwarf_planet",
+   "aliases": [],
+   "path": "136472_makemake"
+  },
+  {
+   "id": "90377_sedna",
+   "display_name": "Sedna",
+   "type": "dwarf_planet",
+   "aliases": [],
+   "path": "90377_sedna"
+  },
+  {
+   "id": "moon",
+   "display_name": "Moon",
+   "type": "moon",
+   "aliases": [
+    "the moon",
+    "luna"
+   ],
+   "path": "earth/moons/moon"
+  },
+  {
+   "id": "phobos",
+   "display_name": "Phobos",
+   "type": "moon",
+   "aliases": [],
+   "path": "mars/moons/phobos"
+  },
+  {
+   "id": "deimos",
+   "display_name": "Deimos",
+   "type": "moon",
+   "aliases": [],
+   "path": "mars/moons/deimos"
+  },
+  {
+   "id": "io",
+   "display_name": "Io",
+   "type": "moon",
+   "aliases": [],
+   "path": "jupiter/moons/io"
+  },
+  {
+   "id": "europa",
+   "display_name": "Europa",
+   "type": "moon",
+   "aliases": [],
+   "path": "jupiter/moons/europa"
+  },
+  {
+   "id": "ganymede",
+   "display_name": "Ganymede",
+   "type": "moon",
+   "aliases": [],
+   "path": "jupiter/moons/ganymede"
+  },
+  {
+   "id": "callisto",
+   "display_name": "Callisto",
+   "type": "moon",
+   "aliases": [],
+   "path": "jupiter/moons/callisto"
+  },
+  {
+   "id": "titan",
+   "display_name": "Titan",
+   "type": "moon",
+   "aliases": [],
+   "path": "saturn/moons/titan"
+  },
+  {
+   "id": "enceladus",
+   "display_name": "Enceladus",
+   "type": "moon",
+   "aliases": [],
+   "path": "saturn/moons/enceladus"
+  },
+  {
+   "id": "mimas",
+   "display_name": "Mimas",
+   "type": "moon",
+   "aliases": [],
+   "path": "saturn/moons/mimas"
+  },
+  {
+   "id": "tethys",
+   "display_name": "Tethys",
+   "type": "moon",
+   "aliases": [],
+   "path": "saturn/moons/tethys"
+  },
+  {
+   "id": "dione",
+   "display_name": "Dione",
+   "type": "moon",
+   "aliases": [],
+   "path": "saturn/moons/dione"
+  },
+  {
+   "id": "rhea",
+   "display_name": "Rhea",
+   "type": "moon",
+   "aliases": [],
+   "path": "saturn/moons/rhea"
+  },
+  {
+   "id": "iapetus",
+   "display_name": "Iapetus",
+   "type": "moon",
+   "aliases": [],
+   "path": "saturn/moons/iapetus"
+  },
+  {
+   "id": "hyperion",
+   "display_name": "Hyperion",
+   "type": "moon",
+   "aliases": [],
+   "path": "saturn/moons/hyperion"
+  },
+  {
+   "id": "miranda",
+   "display_name": "Miranda",
+   "type": "moon",
+   "aliases": [],
+   "path": "uranus/moons/miranda"
+  },
+  {
+   "id": "ariel",
+   "display_name": "Ariel",
+   "type": "moon",
+   "aliases": [],
+   "path": "uranus/moons/ariel"
+  },
+  {
+   "id": "titania",
+   "display_name": "Titania",
+   "type": "moon",
+   "aliases": [],
+   "path": "uranus/moons/titania"
+  },
+  {
+   "id": "oberon",
+   "display_name": "Oberon",
+   "type": "moon",
+   "aliases": [],
+   "path": "uranus/moons/oberon"
+  },
+  {
+   "id": "triton",
+   "display_name": "Triton",
+   "type": "moon",
+   "aliases": [],
+   "path": "neptune/moons/triton"
+  },
+  {
+   "id": "charon",
+   "display_name": "Charon",
+   "type": "moon",
+   "aliases": [],
+   "path": "134340_pluto/moons/charon"
+  },
+  {
+   "id": "dimorphos",
+   "display_name": "Dimorphos",
+   "type": "moon",
+   "aliases": [
+    "DART target moonlet"
+   ],
+   "path": "65803_didymos/moons/dimorphos"
+  },
+  {
+   "id": "4_vesta",
+   "display_name": "Vesta",
+   "type": "asteroid",
+   "aliases": [],
+   "path": "4_vesta"
+  },
+  {
+   "id": "101955_bennu",
+   "display_name": "Bennu",
+   "type": "asteroid",
+   "aliases": [],
+   "path": "101955_bennu"
+  },
+  {
+   "id": "162173_ryugu",
+   "display_name": "Ryugu",
+   "type": "asteroid",
+   "aliases": [],
+   "path": "162173_ryugu"
+  },
+  {
+   "id": "25143_itokawa",
+   "display_name": "Itokawa",
+   "type": "asteroid",
+   "aliases": [],
+   "path": "25143_itokawa"
+  },
+  {
+   "id": "433_eros",
+   "display_name": "Eros",
+   "type": "asteroid",
+   "aliases": [],
+   "path": "433_eros"
+  },
+  {
+   "id": "99942_apophis",
+   "display_name": "Apophis",
+   "type": "asteroid",
+   "aliases": [],
+   "path": "99942_apophis"
+  },
+  {
+   "id": "65803_didymos",
+   "display_name": "Didymos",
+   "type": "asteroid",
+   "aliases": [],
+   "path": "65803_didymos"
+  },
+  {
+   "id": "16_psyche",
+   "display_name": "16 Psyche",
+   "type": "asteroid",
+   "aliases": [
+    "psyche asteroid"
+   ],
+   "path": "16_psyche"
+  },
+  {
+   "id": "152830_dinkinesh",
+   "display_name": "Dinkinesh",
+   "type": "asteroid",
+   "aliases": [],
+   "path": "152830_dinkinesh"
+  },
+  {
+   "id": "486958_arrokoth",
+   "display_name": "Arrokoth",
+   "type": "asteroid",
+   "aliases": [
+    "ultima thule"
+   ],
+   "path": "486958_arrokoth"
+  },
+  {
+   "id": "1p_halley",
+   "display_name": "Halley's Comet",
+   "type": "comet",
+   "aliases": [
+    "halley"
+   ],
+   "path": "1p_halley"
+  },
+  {
+   "id": "67p_churyumov_gerasimenko",
+   "display_name": "Comet 67P",
+   "type": "comet",
+   "aliases": [
+    "67p",
+    "churyumov-gerasimenko"
+   ],
+   "path": "67p_churyumov_gerasimenko"
+  },
+  {
+   "id": "c_1995_o1",
+   "display_name": "Comet Hale-Bopp",
+   "type": "comet",
+   "aliases": [
+    "hale-bopp"
+   ],
+   "path": "c_1995_o1"
+  },
+  {
+   "id": "c_2025_n1",
+   "display_name": "3I/ATLAS",
+   "type": "comet",
+   "aliases": [
+    "3i atlas",
+    "interstellar comet"
+   ],
+   "path": "c_2025_n1"
+  },
+  {
+   "id": "1i_oumuamua",
+   "display_name": "ʻOumuamua",
+   "type": "comet",
+   "aliases": [
+    "oumuamua"
+   ],
+   "path": "1i_oumuamua"
+  },
+  {
+   "id": "sc_voyager_1",
+   "display_name": "Voyager 1",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_voyager_1"
+  },
+  {
+   "id": "sc_voyager_2",
+   "display_name": "Voyager 2",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_voyager_2"
+  },
+  {
+   "id": "sc_pioneer_10",
+   "display_name": "Pioneer 10",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_pioneer_10"
+  },
+  {
+   "id": "sc_pioneer_11",
+   "display_name": "Pioneer 11",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_pioneer_11"
+  },
+  {
+   "id": "sc_juno",
+   "display_name": "Juno",
+   "type": "spacecraft",
+   "aliases": [
+    "juno probe"
+   ],
+   "path": "sc_juno"
+  },
+  {
+   "id": "sc_cassini",
+   "display_name": "Cassini",
+   "type": "spacecraft",
+   "aliases": [
+    "cassini-huygens"
+   ],
+   "path": "sc_cassini"
+  },
+  {
+   "id": "sc_galileo",
+   "display_name": "Galileo",
+   "type": "spacecraft",
+   "aliases": [
+    "galileo probe"
+   ],
+   "path": "sc_galileo"
+  },
+  {
+   "id": "sc_europa_clipper",
+   "display_name": "Europa Clipper",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_europa_clipper"
+  },
+  {
+   "id": "sc_juice",
+   "display_name": "JUICE",
+   "type": "spacecraft",
+   "aliases": [
+    "jupiter icy moons explorer"
+   ],
+   "path": "sc_juice"
+  },
+  {
+   "id": "sc_new_horizons",
+   "display_name": "New Horizons",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_new_horizons"
+  },
+  {
+   "id": "sc_mars_2020",
+   "display_name": "Perseverance (Mars 2020)",
+   "type": "spacecraft",
+   "aliases": [
+    "perseverance",
+    "percy",
+    "mars 2020"
+   ],
+   "path": "sc_mars_2020"
+  },
+  {
+   "id": "sc_mars_science_laboratory",
+   "display_name": "Curiosity (MSL)",
+   "type": "spacecraft",
+   "aliases": [
+    "curiosity",
+    "mars science laboratory"
+   ],
+   "path": "sc_mars_science_laboratory"
+  },
+  {
+   "id": "sc_insight",
+   "display_name": "InSight",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_insight"
+  },
+  {
+   "id": "sc_mars_reconnaissance_orbiter",
+   "display_name": "Mars Reconnaissance Orbiter",
+   "type": "spacecraft",
+   "aliases": [
+    "mro"
+   ],
+   "path": "sc_mars_reconnaissance_orbiter"
+  },
+  {
+   "id": "sc_maven",
+   "display_name": "MAVEN",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_maven"
+  },
+  {
+   "id": "sc_mars_odyssey",
+   "display_name": "Mars Odyssey",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_mars_odyssey"
+  },
+  {
+   "id": "sc_mars_exploration_rover_1",
+   "display_name": "Opportunity",
+   "type": "spacecraft",
+   "aliases": [
+    "opportunity rover"
+   ],
+   "path": "sc_mars_exploration_rover_1"
+  },
+  {
+   "id": "sc_mars_exploration_rover_2",
+   "display_name": "Spirit",
+   "type": "spacecraft",
+   "aliases": [
+    "spirit rover"
+   ],
+   "path": "sc_mars_exploration_rover_2"
+  },
+  {
+   "id": "sc_phoenix",
+   "display_name": "Phoenix",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_phoenix"
+  },
+  {
+   "id": "sc_artemis_1",
+   "display_name": "Artemis I (Orion)",
+   "type": "spacecraft",
+   "aliases": [
+    "artemis 1",
+    "artemis i",
+    "orion"
+   ],
+   "path": "sc_artemis_1"
+  },
+  {
+   "id": "sc_artemis_2",
+   "display_name": "Artemis II",
+   "type": "spacecraft",
+   "aliases": [
+    "artemis 2"
+   ],
+   "path": "sc_artemis_2"
+  },
+  {
+   "id": "sc_capstone",
+   "display_name": "CAPSTONE",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_capstone"
+  },
+  {
+   "id": "sc_lunar_reconnaissance_orbiter",
+   "display_name": "Lunar Reconnaissance Orbiter",
+   "type": "spacecraft",
+   "aliases": [
+    "lro"
+   ],
+   "path": "sc_lunar_reconnaissance_orbiter"
+  },
+  {
+   "id": "sc_jwst",
+   "display_name": "James Webb Space Telescope",
+   "type": "spacecraft",
+   "aliases": [
+    "jwst",
+    "webb"
+   ],
+   "path": "sc_jwst"
+  },
+  {
+   "id": "sc_hubble_space_telescope",
+   "display_name": "Hubble Space Telescope",
+   "type": "spacecraft",
+   "aliases": [
+    "hubble",
+    "hst"
+   ],
+   "path": "sc_hubble_space_telescope"
+  },
+  {
+   "id": "sc_iss",
+   "display_name": "International Space Station",
+   "type": "spacecraft",
+   "aliases": [
+    "iss",
+    "space station"
+   ],
+   "path": "sc_iss"
+  },
+  {
+   "id": "sc_parker_solar_probe",
+   "display_name": "Parker Solar Probe",
+   "type": "spacecraft",
+   "aliases": [
+    "psp",
+    "parker"
+   ],
+   "path": "sc_parker_solar_probe"
+  },
+  {
+   "id": "sc_osiris_rex",
+   "display_name": "OSIRIS-REx / APEX",
+   "type": "spacecraft",
+   "aliases": [
+    "osiris-rex",
+    "osiris-apex"
+   ],
+   "path": "sc_osiris_rex"
+  },
+  {
+   "id": "sc_dart",
+   "display_name": "DART",
+   "type": "spacecraft",
+   "aliases": [
+    "double asteroid redirection test"
+   ],
+   "path": "sc_dart"
+  },
+  {
+   "id": "sc_psyche",
+   "display_name": "Psyche spacecraft",
+   "type": "spacecraft",
+   "aliases": [
+    "psyche mission"
+   ],
+   "path": "sc_psyche"
+  },
+  {
+   "id": "sc_lucy",
+   "display_name": "Lucy",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_lucy"
+  },
+  {
+   "id": "sc_dawn",
+   "display_name": "Dawn",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_dawn"
+  },
+  {
+   "id": "sc_rosetta",
+   "display_name": "Rosetta",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_rosetta"
+  },
+  {
+   "id": "sc_hayabusa_2",
+   "display_name": "Hayabusa2",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_hayabusa_2"
+  },
+  {
+   "id": "sc_messenger",
+   "display_name": "MESSENGER",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_messenger"
+  },
+  {
+   "id": "sc_magellan",
+   "display_name": "Magellan",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_magellan"
+  },
+  {
+   "id": "sc_soho",
+   "display_name": "SOHO",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_soho"
+  },
+  {
+   "id": "sc_sdo",
+   "display_name": "Solar Dynamics Observatory",
+   "type": "spacecraft",
+   "aliases": [
+    "sdo"
+   ],
+   "path": "sc_sdo"
+  },
+  {
+   "id": "sc_ulysses",
+   "display_name": "Ulysses",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_ulysses"
+  },
+  {
+   "id": "sc_spitzer",
+   "display_name": "Spitzer",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_spitzer"
+  },
+  {
+   "id": "sc_kepler_space_telescope",
+   "display_name": "Kepler",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_kepler_space_telescope"
+  },
+  {
+   "id": "sc_tess",
+   "display_name": "TESS",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_tess"
+  },
+  {
+   "id": "sc_chandra",
+   "display_name": "Chandra X-ray Observatory",
+   "type": "spacecraft",
+   "aliases": [
+    "chandra"
+   ],
+   "path": "sc_chandra"
+  },
+  {
+   "id": "sc_roman_space_telescope",
+   "display_name": "Nancy Grace Roman Space Telescope",
+   "type": "spacecraft",
+   "aliases": [
+    "roman"
+   ],
+   "path": "sc_roman_space_telescope"
+  },
+  {
+   "id": "sc_euclid",
+   "display_name": "Euclid",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_euclid"
+  },
+  {
+   "id": "sc_spherex",
+   "display_name": "SPHEREx",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_spherex"
+  },
+  {
+   "id": "sc_dscovr",
+   "display_name": "DSCOVR",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_dscovr"
+  },
+  {
+   "id": "sc_terra",
+   "display_name": "Terra",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_terra"
+  },
+  {
+   "id": "sc_aqua",
+   "display_name": "Aqua",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_aqua"
+  },
+  {
+   "id": "sc_landsat_9",
+   "display_name": "Landsat 9",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_landsat_9"
+  },
+  {
+   "id": "sc_nisar",
+   "display_name": "NISAR",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_nisar"
+  },
+  {
+   "id": "sc_swot",
+   "display_name": "SWOT",
+   "type": "spacecraft",
+   "aliases": [],
+   "path": "sc_swot"
+  },
+  {
+   "id": "story_voyager_grand_tour",
+   "display_name": "Voyager Grand Tour",
+   "type": "story",
+   "aliases": [
+    "grand tour"
+   ],
+   "path": "story/voyager_grand_tour"
+  },
+  {
+   "id": "story_voyager_one_day_light_time",
+   "display_name": "Voyager 1: One Light-Day Away",
+   "type": "story",
+   "aliases": [
+    "voyager light day"
+   ],
+   "path": "story/voyager_one_day_light_time"
+  },
+  {
+   "id": "story_total_solar_eclipse",
+   "display_name": "2024 Total Solar Eclipse",
+   "type": "story",
+   "aliases": [
+    "eclipse 2024",
+    "total eclipse"
+   ],
+   "path": "story/total_solar_eclipse"
+  },
+  {
+   "id": "story_annular_solar_eclipse",
+   "display_name": "Annular Solar Eclipse",
+   "type": "story",
+   "aliases": [
+    "ring of fire eclipse"
+   ],
+   "path": "story/annular_solar_eclipse"
+  },
+  {
+   "id": "story_enceladus_discovery",
+   "display_name": "Enceladus Discovery",
+   "type": "story",
+   "aliases": [],
+   "path": "story/enceladus_discovery"
+  },
+  {
+   "id": "story_psp_perihelion",
+   "display_name": "Parker Solar Probe Perihelion",
+   "type": "story",
+   "aliases": [
+    "closest approach to the sun"
+   ],
+   "path": "story/psp_perihelion"
+  }
+ ]
+}

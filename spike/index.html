@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Eyes spike</title>
+<style>
+  body { margin: 0; font: 13px system-ui; background: #111; color: #ddd; display: grid; grid-template-columns: 1fr 160px; overflow: hidden; height: 100vh; }
+  iframe { width: 100%; height: 100%; border: 0; }
+  #side { padding: 10px; overflow: auto; }
+  input { width: 100%; box-sizing: border-box; }
+  button { margin: 2px 0; }
+  #log { white-space: pre-wrap; word-break: break-all; font: 9px ui-monospace, monospace; }
+</style>
+</head>
+<body>
+<iframe id="eyes" src="https://eyes.nasa.gov/apps/solar-system/#/home?embed=true" allowfullscreen allow="accelerometer; fullscreen"></iframe>
+<div id="side">
+  <input id="url" value="https://eyes.nasa.gov/apps/solar-system/#/jupiter?embed=true" />
+  <button id="setSrc">iframe.src = url</button>
+  <button id="replace">contentWindow.location.replace(url)</button>
+  <button id="assignHash">contentWindow.location.hash = hash</button>
+  <div id="log"></div>
+</div>
+<script>
+  // Records every iframe "load" event: a full document reload fires one,
+  // a same-document (hash-only) navigation does not.
+  const f = document.getElementById('eyes');
+  const log = (m) => { document.getElementById('log').textContent += new Date().toISOString().slice(11, 23) + ' ' + m + '\n'; window.__log = (window.__log || []).concat(m); };
+  let loads = 0;
+  f.addEventListener('load', () => { loads++; log('LOAD #' + loads); });
+  const url = () => document.getElementById('url').value;
+  document.getElementById('setSrc').onclick = () => { f.src = url(); log('set src ' + url()); };
+  document.getElementById('replace').onclick = () => {
+    try { f.contentWindow.location.replace(url()); log('replace ok'); } catch (e) { log('replace ERR ' + e.message); }
+  };
+  document.getElementById('assignHash').onclick = () => {
+    try { f.contentWindow.location.hash = url().split('#')[1]; log('hash assign ok'); } catch (e) { log('hash ERR ' + e.message); }
+  };
+  window.__set = (u) => { f.src = u; log('set src ' + u); };
+  window.__loads = () => loads;
+</script>
+</body>
+</html>
