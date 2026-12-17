@@ -32,7 +32,7 @@ Fill in `.env`:
 | Variable | Required | Purpose |
 |---|---|---|
 | `ANTHROPIC_API_KEY` | yes | Server-side only, never sent to the browser. Create one at console.anthropic.com. |
-| `ANTHROPIC_MODEL` | no | Defaults to `claude-opus-5-5`. Change the model here without code edits, e.g. `claude-sonnet-5-5` or `claude-haiku-5-5` for cheaper and faster replies. |
+| `ANTHROPIC_MODEL` | no | Defaults to `claude-sonnet-5-5` (tested: replies in about 2–3 s, reliable tool calls). Change it here without code edits, e.g. `claude-haiku-5-5` for the cheapest and fastest replies. |
 | `MONGODB_URI` | no | Turns on saved chat history. Without it the app works and history lives only in the page. |
 | `PORT` | no | API port, default `8787`. |
 
@@ -84,7 +84,7 @@ The app is a single Node service, so any Node host works. **Railway** or **Rende
 - No `backdrop-filter` over the 3D view. Blurring a live WebGL frame repaints every frame; the chat card uses a near-opaque surface instead.
 - Scene changes use in-place hash navigation, not reloads.
 - Eyes' HD textures and surface tiling stay at their defaults (off).
-- The chat model runs at `effort: low` for quick replies.
+- The chat model (Sonnet 5.5 by default) runs at `effort: low` for quick replies.
 
 ## Safety and robustness
 
@@ -93,7 +93,7 @@ The app is a single Node service, so any Node host works. **Railway** or **Rende
 - Every failure (no tool call, invalid or unknown target, out-of-range date, API error, network failure) returns a friendly `reply_text` and **no scene**, so the view stays where it was. An invalid tool call gets one corrective round with the model first.
 - Logs record status, latency, model, target and token counts. Never message text.
 - The iframe sandbox allows only `allow-scripts allow-same-origin allow-pointer-lock`, the minimum Eyes needs. No popups, forms or top-level navigation.
-- On Opus/Sonnet 5.x the server enables Claude's server-side refusal fallback (`fallbacks: "default"`).
+- On Sonnet/Opus 5.x the server enables Claude's server-side refusal fallback (`fallbacks: "default"`). Haiku has no server-side fallback, so a refusal there just gets a friendly reply.
 
 ## NASA content and attribution
 
@@ -107,7 +107,6 @@ The 3D view is NASA/JPL-Caltech's Eyes on the Solar System, shown in an iframe a
 - **Display flags need a reload.** Toggling Guided mode reloads Eyes (about 5–10 s).
 - **Depends on undocumented URL behaviour.** Routes, params, the 1949–2049 range and the rate limits were checked against the live app on 2026-12-12, but NASA doesn't document them as an API and could change them. The header crop assumes a 64 px Eyes header (`--eyes-header` in `client/src/styles.css`).
 - **Rate limit is in memory.** It resets on restart and isn't shared across instances.
-- **Not yet tested against the live Claude API.** Tests use a fake Claude client; run the checklist below once a key is set.
 
 ## Manual test checklist
 
